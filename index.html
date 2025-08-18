@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Até o Último Homem - Página do Filme</title>
+    <style>
+        /* Estilos CSS para a página */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0d0d0d;
+            color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #1a1a1a;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .movie-header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #333;
+        }
+
+        .movie-header h1 {
+            font-size: 3em;
+            margin: 0;
+            color: #e6e6e6;
+        }
+
+        .movie-header p {
+            font-size: 1.2em;
+            color: #bbb;
+        }
+
+        .movie-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+        }
+        
+        @media (min-width: 768px) {
+            .movie-content {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+        }
+
+        .poster {
+            flex: 0 0 350px;
+            max-width: 100%;
+        }
+
+        .poster img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .details {
+            flex: 1;
+            text-align: left;
+        }
+
+        .details h2 {
+            color: #e6e6e6;
+            border-left: 4px solid #c0392b;
+            padding-left: 10px;
+        }
+        
+        .details ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .details li {
+            margin-bottom: 10px;
+        }
+        
+        .details strong {
+            color: #dcdcdc;
+        }
+
+        .synopsis {
+            margin-top: 20px;
+        }
+
+        .trailer {
+            width: 100%;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .trailer h2 {
+            color: #e6e6e6;
+            margin-bottom: 15px;
+        }
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* Proporção 16:9 */
+            height: 0;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="movie-header">
+            <h1>Até o Último Homem</h1>
+            <p>Hacksaw Ridge</p>
+        </header>
+
+        <main class="movie-content">
+            <div class="poster">
+                <img src="https://m.media-amazon.com/images/I/71R2o5nK8EL._AC_UF894,1000_QL80_.jpg" alt="Pôster do filme Até o Último Homem">
+            </div>
+
+            <div class="details">
+                <h2>Detalhes</h2>
+                <ul>
+                    <li><strong>Direção:</strong> Mel Gibson</li>
+                    <li><strong>Elenco Principal:</strong> Andrew Garfield, Sam Worthington, Luke Bracey</li>
+                    <li><strong>Gênero:</strong> Drama, Guerra, Biografia</li>
+                    <li><strong>Ano de Lançamento:</strong> 2016</li>
+                    <li><strong>Duração:</strong> 139 minutos</li>
+                </ul>
+
+                <section class="synopsis">
+                    <h2>Sinopse</h2>
+                    <p>
+                        O filme conta a história real de Desmond Doss, um paramédico do exército americano que, durante a Batalha de Okinawa na Segunda Guerra Mundial, se recusa a pegar em armas ou matar pessoas. Ele se torna o primeiro Opositor Consciente na história dos EUA a receber a Medalha de Honra do Congresso por salvar 75 homens sem disparar um único tiro.
+                    </p>
+                </section>
+            </div>
+        </main>
+
+        <section class="trailer">
+            <h2>Assista ao Trailer</h2>
+            <div class="video-container">
+                <iframe 
+                    width="560" 
+                    height="315" 
+                    src="https://www.youtube.com/embed/5D34-h32688" 
+                    title="Trailer Oficial de Até o Último Homem" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
